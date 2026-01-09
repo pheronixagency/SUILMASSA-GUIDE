@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sijilmassa Guide - Discover authentic Moroccan heritage, ancient caravan routes, kasbahs, oases, and forgotten stories of Southeastern Morocco.">
+    <meta name="keywords" content="Sijilmassa, Tafilalt, Morocco, heritage, culture, kasbahs, oases, desert, Sahara, caravan routes">
+    <title>Sijilmassa Guide | Authentic Moroccan Heritage & Culture</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/icons/favicon.ico" type="image/x-icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Lora:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    
+    <!-- Affiliate Config -->
+    <script src="assets/js/affiliate-config.js"></script>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <p>🏜️ Discover the Hidden Heritage of Southeastern Morocco</p>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/images/icons/Logo.svg" alt="Sijilmassa Guide Logo">
+                    </a>
+                </div>
+
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="shop/index.html">Travel Guide</a></li>
+                        <li><a href="history/index.html">History</a></li>
+                        <li><a href="culture/index.html">Culture</a></li>
+                        <li><a href="darija/index.html">Darija</a></li>
+                        <li class="dropdown">
+                            <a href="#">Pages</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="blog/index.html">Blog</a></li>
+                                <li><a href="about/index.html">About Us</a></li>
+                                <li><a href="visual-stories/index.html">Visual Stories</a></li>
+                                <li><a href="contact/index.html">Contact</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <a href="partners/index.html" class="btn-primary">Booking</a>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="assets/images/hero/hero-1.webp" alt="Sijilmassa Desert Landscape">
+            </div>
+            <div class="hero-slide">
+                <img src="assets/images/hero/hero-2.webp" alt="Ancient Kasbahs of Tafilalt">
+            </div>
+            <div class="hero-slide">
+                <img src="assets/images/hero/hero-3.webp" alt="Moroccan Oases">
+            </div>
+            <div class="hero-slide">
+                <img src="assets/images/hero/hero-4.webp" alt="Traditional Crafts">
+            </div>
+        </div>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title animate-in">Journey Into The Soul Of The Desert</h1>
+                <p class="hero-subtitle animate-in delay-1">Uncover the hidden heritage of Sijilmassa. Ancient caravan routes, forgotten stories, and timeless traditions await.</p>
+                
+                <!-- Booking Form -->
+                <div class="booking-container animate-in delay-2">
+                    <!-- Toggle Buttons -->
+                    <div class="booking-toggle">
+                        <button class="toggle-btn active" data-form="flight">✈️ Flight Tickets</button>
+                        <button class="toggle-btn" data-form="hotel">🏨 Hotels</button>
+                    </div>
+
+                    <!-- Flight Form -->
+                    <form class="booking-form active-form" id="flight-form">
+                        <input type="text" placeholder="From" value="Errachidia">
+                        <input type="text" placeholder="Destination">
+                        <input type="date" placeholder="Depart">
+                        <input type="date" placeholder="Return">
+                        <select>
+                            <option>1 passenger</option>
+                            <option>2 passengers</option>
+                            <option>3 passengers</option>
+                            <option>4+ passengers</option>
+                        </select>
+                        <button type="submit" class="btn-search">Search Flights</button>
+                    </form>
+
+                    <!-- Hotel Form -->
+                    <form class="booking-form" id="hotel-form">
+                        <input type="text" placeholder="City" value="Erfoud">
+                        <input type="date" placeholder="Check-in">
+                        <input type="date" placeholder="Check-out">
+                        <select>
+                            <option>1 room</option>
+                            <option>2 rooms</option>
+                            <option>3 rooms</option>
+                            <option>4+ rooms</option>
+                        </select>
+                        <select>
+                            <option>1-2 guests</option>
+                            <option>3-4 guests</option>
+                            <option>5+ guests</option>
+                        </select>
+                        <button type="submit" class="btn-search">Search Hotels</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Offer Section -->
+    <section class="offers-section">
+        <div class="container">
+            <h2 class="section-title">What We Offer</h2>
+            <p class="offers-subtitle">Deep cultural resources for authentic Moroccan exploration</p>
+            
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-icon">🗺️</div>
+                    <h3>Travel Guides</h3>
+                    <p>Detailed guides to 30+ cultural sites with historical context and local insights.</p>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">📚</div>
+                    <h3>Darija Dictionary</h3>
+                    <p>5,000+ words to help you connect authentically with locals.</p>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">🏛️</div>
+                    <h3>Rich History</h3>
+                    <p>Stories of ancient dynasties, scholars, and the trans-Saharan trade.</p>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">🎨</div>
+                    <h3>Living Culture</h3>
+                    <p>Traditions, crafts, music, and festivals that define the region.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Content Section -->
+    <section class="featured-content">
+        <div class="container">
+            <h2 class="section-title">Latest Stories</h2>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/hero/hero-2.webp" alt="Ancient Kasbah">
+                        <span class="blog-tag">Places</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="guide/places.html">Exploring the Ancient Kasbahs of Tafilalt</a></h3>
+                        <p>Discover the architectural wonders of Tafilalt's kasbahs, their history, and the families who still preserve these ancient fortresses today.</p>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/hero/hero-3.webp" alt="Desert Oasis">
+                        <span class="blog-tag">Routes</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="guide/routes.html">The Caravan Routes of Sijilmassa</a></h3>
+                        <p>Follow the ancient trade routes that made Sijilmassa one of the most important cities in trans-Saharan commerce.</p>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/hero/hero-4.webp" alt="Living Heritage">
+                        <span class="blog-tag">Encounters</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="blog/index.html">Tea Time with Hassan: Stories from Rissani's Living Memory</a></h3>
+                        <p>Conversations with local elders reveal the living heritage of the Tafilalt region and the traditions that continue to shape community life.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-cta">
+                <a href="blog/index.html" class="btn-secondary">View All Stories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Sijilmassa Guide</h2>
+                <p>Sijilmassa Guide is a cultural project dedicated to preserving and sharing the authentic heritage of Southeastern Morocco. We document forgotten stories, ancient traditions, and the people who keep this rich cultural legacy alive.</p>
+                <p>From the ancient caravan city of Sijilmassa to the palm groves of Tafilalt, we explore what makes this region unique through deep storytelling, careful research, and respect for local communities.</p>
+                <a href="about/index.html" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Sijilmassa Guide</h4>
+                    <p>Authentic Moroccan heritage, cultural stories, and forgotten histories of Southeastern Morocco.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/sijilmassaguide" target="_blank" aria-label="Facebook">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/sijilmassaguide" target="_blank" aria-label="Instagram">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://pinterest.com/sijilmassaguide" target="_blank" aria-label="Pinterest">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.406.042-3.442.218-.936 1.407-5.965 1.407-5.965s-.359-.719-.359-1.781c0-1.669.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.208 0 1.031.397 2.137.893 2.739.098.119.112.223.083.344l-.333 1.36c-.053.22-.174.266-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.608 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="guide/index.html">Travel Guide</a></li>
+                        <li><a href="history/index.html">History</a></li>
+                        <li><a href="culture/index.html">Culture</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="darija/index.html">Darija Dictionary</a></li>
+                        <li><a href="visual-stories/index.html">Visual Stories</a></li>
+                        <li><a href="blog/index.html">Blog</a></li>
+                        <li><a href="shop/index.html">Shop</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="about/index.html">About Us</a></li>
+                        <li><a href="contact/index.html">Contact</a></li>
+                        <li><a href="partners/index.html">Partners</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sijilmassa Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/components.js"></script>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/components.js"></script>
+
+</body>
+</html>
+

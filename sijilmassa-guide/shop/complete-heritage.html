@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get the complete Sijilmassa Guide bundle: Cultural Travel Guide + Darija Dictionary. Save $18 and get everything you need for authentic Moroccan cultural exploration.">
+    <title>Complete Heritage Bundle | Sijilmassa Guide</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Complete Heritage Bundle | Sijilmassa Guide">
+    <meta property="og:description" content="Everything you need for authentic Moroccan cultural travel. Travel Guide + Darija Dictionary. Save $18!">
+    <meta property="og:type" content="product">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/icons/favicon.ico" type="image/x-icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Lora:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+    
+    <style>
+        .bundle-hero {
+            background: linear-gradient(135deg, #5c4033 0%, #c1704c 50%, #b8860b 100%);
+            padding: 8rem 0;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        .bundle-hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+        .best-value-badge {
+            position: absolute;
+            top: 20px; right: 20px;
+            background: rgba(255,255,255,0.2);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            backdrop-filter: blur(10px);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-in { animation: fadeInUp 0.8s ease-out forwards; }
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+        .price-card {
+            background: rgba(255,255,255,0.15);
+            padding: 3rem;
+            border-radius: 20px;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .product-card {
+            background: white;
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            border: 3px solid var(--color-terracotta);
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover { transform: translateY(-8px); }
+        .product-icon {
+            background: linear-gradient(135deg, #6b7a5c, #b8860b);
+            width: 100px; height: 100px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            flex-shrink: 0;
+        }
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        }
+        .testimonial-stars { color: #f4c430; margin-bottom: 1rem; }
+        .testimonial-avatar {
+            width: 50px; height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--color-terracotta), var(--color-gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+        }
+        .faq-item {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--color-deep-brown);
+        }
+        .faq-question:hover { background: var(--color-warm-cream); }
+        .faq-icon { color: var(--color-terracotta); transition: transform 0.3s; }
+        .faq-item.active .faq-icon { transform: rotate(45deg); }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 2rem;
+            line-height: 1.8;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 2rem 1.5rem;
+        }
+        .guarantee-box {
+            background: linear-gradient(135deg, #f8f9f0, #fff);
+            border: 3px solid var(--color-olive-green);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+        }
+        .guarantee-badge {
+            width: 80px; height: 80px;
+            background: var(--color-olive-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2.5rem;
+        }
+        .cta-button {
+            background-color: var(--color-desert-sand);
+            color: var(--color-deep-brown);
+            border: none;
+            padding: 1.5rem 4rem;
+            font-size: 1.3rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            display: inline-block;
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+        .cta-button:hover { transform: scale(1.05); }
+        .feature-check { padding-left: 1.5rem; position: relative; }
+        .feature-check::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--color-olive-green);
+            font-weight: 700;
+        }
+        @media (max-width: 768px) {
+            .bundle-hero { padding: 5rem 0; }
+            .bundle-hero h1 { font-size: 2.5rem !important; }
+            .product-card > div { flex-direction: column; text-align: center; }
+            .product-icon { margin: 0 auto 1.5rem; }
+            .testimonials-grid, .bonuses-grid { grid-template-columns: 1fr !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar" style="background: linear-gradient(90deg, #5c4033, #c1704c, #b8860b);">
+        <p>🎁 BEST VALUE: Save $18 with the Complete Heritage Bundle!</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="../index.html">
+                        <img src="../assets/images/icons/Logo.svg" alt="Sijilmassa Guide Logo">
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../guide/index.html">Travel Guide</a></li>
+                        <li><a href="../darija/index.html">Darija</a></li>
+                        <li><a href="index.html">Shop</a></li>
+                    </ul>
+                </nav>
+                <a href="#buy-now" class="btn-primary">Buy Bundle - $50</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bundle-hero">
+        <div class="best-value-badge">🏆 BEST VALUE</div>
+        <div class="container">
+            <div style="max-width: 1000px; margin: 0 auto; text-align: center; position: relative; z-index: 1;">
+                <div class="animate-in" style="background: rgba(255,255,255,0.15); padding: 0.75rem 2rem; border-radius: 30px; display: inline-block; margin-bottom: 2rem; font-weight: 600;">
+                    🎁 Complete Bundle • Everything You Need
+                </div>
+                <h1 class="animate-in delay-1" style="font-size: 4rem; margin-bottom: 1.5rem; color: white; line-height: 1.2; font-family: 'Playfair Display', serif;">
+                    The Complete Heritage Bundle
+                </h1>
+                <p class="animate-in delay-2" style="font-size: 1.4rem; line-height: 1.8; margin-bottom: 2rem; color: rgba(255,255,255,0.95);">
+                    Everything you need for deep cultural engagement with Southeastern Morocco. Travel guide, language mastery, and cultural insights—all in one package.
+                </p>
+                
+                <div class="price-card animate-in delay-3">
+                    <div style="font-size: 1.2rem; margin-bottom: 1rem; opacity: 0.9;">Complete Package Value:</div>
+                    <div style="font-size: 2.5rem; text-decoration: line-through; opacity: 0.6;">$68</div>
+                    <div style="font-size: 5rem; font-weight: 700; color: var(--color-desert-sand); font-family: 'Playfair Display', serif;">$50</div>
+                    <div style="font-size: 1.3rem; font-weight: 600; color: var(--color-desert-sand);">Save $18 (26% Off)</div>
+                </div>
+                
+                <a href="#buy-now" class="cta-button" style="margin-bottom: 2rem;">Get the Complete Bundle Now</a>
+                
+                <p style="font-size: 1rem; opacity: 0.85;">
+                    ✓ Instant download • ✓ Lifetime updates • ✓ All devices • ✓ 30-day guarantee
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Bar -->
+    <section style="background: var(--color-deep-brown); padding: 1.5rem 0; color: white;">
+        <div class="container">
+            <div style="display: flex; justify-content: center; align-items: center; gap: 4rem; flex-wrap: wrap; text-align: center;">
+                <div>
+                    <div style="font-size: 2rem; font-weight: 700; color: var(--color-desert-sand);">500+</div>
+                    <div style="font-size: 0.9rem; opacity: 0.8;">Happy Travelers</div>
+                </div>
+                <div>
+                    <div style="font-size: 2rem; font-weight: 700; color: var(--color-desert-sand);">4.9/5</div>
+                    <div style="font-size: 0.9rem; opacity: 0.8;">Average Rating</div>
+                </div>
+                <div>
+                    <div style="font-size: 2rem; font-weight: 700; color: var(--color-desert-sand);">200+</div>
+                    <div style="font-size: 0.9rem; opacity: 0.8;">Pages of Content</div>
+                </div>
+                <div>
+                    <div style="font-size: 2rem; font-weight: 700; color: var(--color-desert-sand);">5,000+</div>
+                    <div style="font-size: 0.9rem; opacity: 0.8;">Darija Words</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included -->
+    <section style="padding: 6rem 0; background-color: var(--color-warm-cream);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 1rem; color: var(--color-deep-brown); font-family: 'Playfair Display', serif;">Everything Included in This Bundle</h2>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 4rem; color: var(--color-dark-gray);">
+                Get both our flagship products plus exclusive bonuses—the most complete resource for Moroccan cultural travel.
+            </p>
+            
+            <div style="max-width: 1100px; margin: 0 auto; display: grid; gap: 2rem;">
+                
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div style="display: flex; align-items: start; gap: 2rem;">
+                        <div class="product-icon">🗺️</div>
+                        <div style="flex: 1;">
+                            <div style="display: inline-block; background: var(--color-terracotta); color: white; padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.85rem; font-weight: 700; margin-bottom: 1rem;">VALUE: $39</div>
+                            <h3 style="font-size: 1.8rem; color: var(--color-deep-brown); margin-bottom: 1rem; font-family: 'Playfair Display', serif;">Sijilmassa Cultural Travel Guide</h3>
+                            <p style="margin-bottom: 1.5rem; line-height: 1.8;">
+                                Your complete guide to 30+ cultural sites, historical context, suggested routes, cultural etiquette, and local contacts. 200+ pages of deep cultural insights.
+                            </p>
+                            <ul style="list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+                                <li class="feature-check">30+ detailed site guides</li>
+                                <li class="feature-check">Historical context</li>
+                                <li class="feature-check">10+ cultural routes</li>
+                                <li class="feature-check">Local recommendations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div style="display: flex; align-items: start; gap: 2rem;">
+                        <div class="product-icon" style="background: linear-gradient(135deg, #5c4033, #c1704c);">📚</div>
+                        <div style="flex: 1;">
+                            <div style="display: inline-block; background: var(--color-terracotta); color: white; padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.85rem; font-weight: 700; margin-bottom: 1rem;">VALUE: $29</div>
+                            <h3 style="font-size: 1.8rem; color: var(--color-deep-brown); margin-bottom: 1rem; font-family: 'Playfair Display', serif;">Moroccan Darija Dictionary</h3>
+                            <p style="margin-bottom: 1.5rem; line-height: 1.8;">
+                                Master the everyday language of Morocco. 5,000+ words with pronunciations, example sentences, and cultural usage notes organized by theme.
+                            </p>
+                            <ul style="list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+                                <li class="feature-check">5,000+ words & phrases</li>
+                                <li class="feature-check">Pronunciation guides</li>
+                                <li class="feature-check">Example sentences</li>
+                                <li class="feature-check">Cultural context</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bonuses -->
+                <div style="background: linear-gradient(135deg, rgba(184, 134, 11, 0.1), rgba(193, 112, 76, 0.1)); border-radius: 16px; padding: 3rem; border: 2px dashed var(--color-gold);">
+                    <h3 style="font-size: 1.8rem; color: var(--color-gold); margin-bottom: 2rem; text-align: center;">🎁 Exclusive Bundle Bonuses</h3>
+                    <div class="bonuses-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div style="background: white; padding: 1.5rem; border-radius: 12px;">
+                            <h4 style="color: var(--color-deep-brown); margin-bottom: 0.75rem;">📖 Heritage Reading List</h4>
+                            <p style="margin: 0; line-height: 1.6;">Curated books, articles, and documentaries about Moroccan history and culture.</p>
+                        </div>
+                        <div style="background: white; padding: 1.5rem; border-radius: 12px;">
+                            <h4 style="color: var(--color-deep-brown); margin-bottom: 0.75rem;">🎧 Audio Pronunciations</h4>
+                            <p style="margin: 0; line-height: 1.6;">50+ essential Darija phrases with native speaker audio.</p>
+                        </div>
+                        <div style="background: white; padding: 1.5rem; border-radius: 12px;">
+                            <h4 style="color: var(--color-deep-brown); margin-bottom: 0.75rem;">📧 Priority Email Support</h4>
+                            <p style="margin: 0; line-height: 1.6;">Direct access to our team for travel and language questions.</p>
+                        </div>
+                        <div style="background: white; padding: 1.5rem; border-radius: 12px;">
+                            <h4 style="color: var(--color-deep-brown); margin-bottom: 0.75rem;">🆕 Lifetime Updates</h4>
+                            <p style="margin: 0; line-height: 1.6;">All future updates and new content at no extra cost.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section style="padding: 6rem 0; background: linear-gradient(180deg, #fff 0%, var(--color-light-gray) 100%);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 1rem; color: var(--color-deep-brown); font-family: 'Playfair Display', serif;">What Travelers Say</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto 4rem; color: var(--color-dark-gray);">
+                Join hundreds of travelers who've discovered authentic Morocco
+            </p>
+            
+            <div class="testimonials-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; max-width: 1100px; margin: 0 auto;">
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p style="line-height: 1.8; margin-bottom: 1.5rem;">
+                        "This bundle completely transformed my trip to Morocco. The cultural context helped me understand what I was seeing, and locals were so happy when I tried speaking Darija!"
+                    </p>
+                    <div style="display: flex; align-items: center; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--color-light-gray);">
+                        <div class="testimonial-avatar">SM</div>
+                        <div>
+                            <div style="font-weight: 600;">Sarah M.</div>
+                            <div style="font-size: 0.9rem; color: var(--color-dark-gray);">California, USA</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p style="line-height: 1.8; margin-bottom: 1.5rem;">
+                        "Best travel investment I've made. The guide took me to places no tourist bus goes, and the dictionary helped me make real connections with artisans in Rissani."
+                    </p>
+                    <div style="display: flex; align-items: center; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--color-light-gray);">
+                        <div class="testimonial-avatar">JD</div>
+                        <div>
+                            <div style="font-weight: 600;">James D.</div>
+                            <div style="font-size: 0.9rem; color: var(--color-dark-gray);">London, UK</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p style="line-height: 1.8; margin-bottom: 1.5rem;">
+                        "As someone with Moroccan heritage reconnecting with my roots, this bundle was invaluable. The historical depth and language resources are exceptional."
+                    </p>
+                    <div style="display: flex; align-items: center; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--color-light-gray);">
+                        <div class="testimonial-avatar">LB</div>
+                        <div>
+                            <div style="font-weight: 600;">Leila B.</div>
+                            <div style="font-size: 0.9rem; color: var(--color-dark-gray);">Paris, France</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section style="padding: 5rem 0; background-color: var(--color-warm-cream);">
+        <div class="container">
+            <div class="guarantee-box" style="max-width: 800px; margin: 0 auto;">
+                <div class="guarantee-badge">🛡️</div>
+                <h3 style="font-size: 2rem; color: var(--color-deep-brown); margin-bottom: 1rem; font-family: 'Playfair Display', serif;">30-Day Money-Back Guarantee</h3>
+                <p style="font-size: 1.2rem; line-height: 1.8; max-width: 600px; margin: 0 auto;">
+                    Try the Complete Heritage Bundle risk-free. If you're not completely satisfied within 30 days, we'll refund your purchase—no questions asked.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="padding: 6rem 0;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 1rem; color: var(--color-deep-brown); font-family: 'Playfair Display', serif; font-size: 2.5rem;">Frequently Asked Questions</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto 4rem; color: var(--color-dark-gray);">
+                Everything you need to know about the Complete Heritage Bundle
+            </p>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What format are the digital products?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Both products are high-quality PDFs that work on any device. You can read them offline or print them. Audio pronunciations are MP3 files.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I access products on multiple devices?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! You'll receive access links that work on any device—computers, tablets, phones, etc. Download once and use everywhere.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer refunds?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely! We offer a 30-day money-back guarantee. If you're not satisfied, we'll refund your purchase completely—no questions asked.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Will there be updates to the products?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! You get lifetime updates at no extra cost. Whenever we release new versions with additional content, you'll receive them automatically via email.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="buy-now" style="padding: 6rem 0; background: linear-gradient(135deg, var(--color-deep-brown), var(--color-terracotta), var(--color-gold)); color: white;">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h2 style="font-size: 3rem; margin-bottom: 1.5rem; color: white; font-family: 'Playfair Display', serif;">Get the Complete Bundle Today</h2>
+                <p style="font-size: 1.3rem; margin-bottom: 3rem; line-height: 1.8; color: rgba(255,255,255,0.95);">
+                    The most comprehensive resource for authentic Moroccan cultural travel.
+                </p>
+                
+                <div style="background: rgba(255,255,255,0.15); padding: 3rem; border-radius: 20px; backdrop-filter: blur(10px);">
+                    <div style="margin-bottom: 2rem;">
+                        <div style="font-size: 1.5rem; opacity: 0.9;">Complete Heritage Bundle</div>
+                        <div style="font-size: 4rem; font-weight: 700; color: var(--color-desert-sand); font-family: 'Playfair Display', serif;">$50</div>
+                        <div style="font-size: 1.2rem; opacity: 0.8;"><del>$68</del> • Save $18</div>
+                    </div>
+                    
+                    <ul style="list-style: none; padding: 0; margin: 2rem auto; text-align: left; max-width: 400px;">
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.2);">✓ Cultural Travel Guide ($39)</li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.2);">✓ Darija Dictionary ($29)</li>
+                        <li style="padding: 0.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.2);">✓ 4 Exclusive Bonuses</li>
+                        <li style="padding: 0.75rem 0;">✓ 30-Day Guarantee + Lifetime Updates</li>
+                    </ul>
+                    
+                    <a href="#" class="cta-button" style="margin-bottom: 1.5rem;">Get Complete Bundle - $50</a>
+                    
+                    <p style="font-size: 1rem; opacity: 0.85;">
+                        🔒 Secure checkout • ⚡ Instant download • 📱 All devices
+                    </p>
+                </div>
+
+                <p style="margin-top: 2rem; opacity: 0.9;">
+                    ❤️ Your purchase supports cultural preservation in Southeastern Morocco
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Sijilmassa Guide</h4>
+                    <p>Authentic Moroccan heritage, cultural stories, and forgotten histories of Southeastern Morocco.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="complete-heritage.html">Complete Bundle</a></li>
+                        <li><a href="darija-dictionary.html">Darija Dictionary</a></li>
+                        <li><a href="cultural-travel-guide.html">Travel Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="../guide/index.html">Free Guides</a></li>
+                        <li><a href="../darija/index.html">Free Darija</a></li>
+                        <li><a href="../contact/index.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sijilmassa Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/components.js"></script>
+    
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
+

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Sijilmassa Guide - Get in touch with us for inquiries, collaborations, or more information about Southeastern Morocco heritage.">
+    <title>Contact Us | Sijilmassa Guide</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/icons/favicon.ico" type="image/x-icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <p>Welcome to Sijilmassa Guide</p>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="../index.html">
+                        <img src="../assets/images/icons/Logo.svg" alt="Sijilmassa Guide Logo">
+                    </a>
+                </div>
+
+                <!-- Navigation Menu -->
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../shop/index.html">Travel Guide</a></li>
+                        <li><a href="../history/index.html">History</a></li>
+                        <li><a href="../culture/index.html">Culture</a></li>
+                        <li><a href="../darija/index.html">Darija</a></li>
+                        <li class="dropdown">
+                            <a href="#">Pages</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="../blog/index.html">Blog</a></li>
+                                <li><a href="../about/index.html">About Us</a></li>
+                                <li><a href="../visual-stories/index.html">Visual Stories</a></li>
+                                <li><a href="index.html" class="active">Contact</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- CTA Button -->
+                <a href="../partners/index.html" class="btn-primary">Booking</a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p class="hero-subtitle">We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section style="padding: 4rem 0;">
+        <div class="container">
+            
+            <div class="contact-wrapper">
+                
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p style="margin-bottom: 2rem; color: var(--color-dark-text);">
+                        Have questions about Sijilmassa, Tafilalt heritage, or our cultural guides? Want to contribute stories or collaborate on preserving local heritage? We're here to help.
+                    </p>
+                    
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p style="color: var(--color-dark-text);">
+                            <a href="mailto:hello@sijilmassaguide.com" style="color: var(--color-terracotta);">hello@sijilmassaguide.com</a>
+                        </p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>Location</h4>
+                        <p style="color: var(--color-dark-text);">
+                            Tafilalt Region<br>
+                            Southeastern Morocco
+                        </p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>Response Time</h4>
+                        <p style="color: var(--color-dark-text);">
+                            We typically respond within 24-48 hours
+                        </p>
+                    </div>
+                    
+                    <div class="divider" style="margin: 2rem 0;"></div>
+                    
+                    <div class="contact-item">
+                        <h4>What We're Looking For</h4>
+                        <ul style="list-style: none; padding: 0; color: var(--color-dark-text); line-height: 2;">
+                            <li>✓ Local stories and oral histories</li>
+                            <li>✓ Collaboration with cultural organizations</li>
+                            <li>✓ Historical documentation and research</li>
+                            <li>✓ Photography and visual stories</li>
+                            <li>✓ Traditional craft documentation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 style="color: var(--color-deep-brown); margin-bottom: 1.5rem;">Send Us a Message</h3>
+                    
+                    <form id="contact-form-main" data-validate>
+                        
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="collaboration">Collaboration Opportunity</option>
+                                <option value="story">Share a Story</option>
+                                <option value="research">Research & Documentation</option>
+                                <option value="visit">Planning a Visit</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Tell us more about your inquiry..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                        
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--color-medium-gray); text-align: center;">
+                            * Required fields
+                        </p>
+                    </form>
+                    
+                    <!-- Success Message (hidden by default) -->
+                    <div id="form-success" style="display: none; margin-top: 2rem; padding: 1.5rem; background-color: #d4edda; color: #155724; border-radius: 8px; text-align: center;">
+                        <strong>Thank you!</strong> Your message has been sent successfully. We'll get back to you soon.
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="background-color: var(--color-light-gray); padding: 4rem 0;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem; color: var(--color-deep-brown);">Frequently Asked Questions</h2>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                
+                <!-- FAQ Item 1 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" style="background-color: var(--color-white); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; cursor: pointer; transition: all 0.3s ease;">
+                        <h3 style="margin: 0; font-size: 1.2rem; color: var(--color-deep-brown);">Can I contribute stories or information to Sijilmassa Guide?</h3>
+                    </div>
+                    <div class="accordion-content" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                        <div style="padding: 1.5rem; background-color: var(--color-warm-cream); border-radius: 8px; margin-bottom: 1rem;">
+                            <p>Absolutely! We actively seek contributions from local communities, researchers, and heritage enthusiasts. Whether you have oral histories, historical documentation, photographs, or knowledge about traditional crafts, we'd love to hear from you. Contact us using the form above and select "Share a Story" as your subject.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" style="background-color: var(--color-white); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; cursor: pointer;">
+                        <h3 style="margin: 0; font-size: 1.2rem; color: var(--color-deep-brown);">Do you offer guided tours or travel services?</h3>
+                    </div>
+                    <div class="accordion-content" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                        <div style="padding: 1.5rem; background-color: var(--color-warm-cream); border-radius: 8px; margin-bottom: 1rem;">
+                            <p>Sijilmassa Guide is primarily a cultural documentation project. While we provide detailed guides and information, we don't currently offer tour services. However, we can connect you with trusted local guides who specialize in cultural and heritage tours of the region.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" style="background-color: var(--color-white); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; cursor: pointer;">
+                        <h3 style="margin: 0; font-size: 1.2rem; color: var(--color-deep-brown);">How can I support the preservation of Tafilalt heritage?</h3>
+                    </div>
+                    <div class="accordion-content" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                        <div style="padding: 1.5rem; background-color: var(--color-warm-cream); border-radius: 8px; margin-bottom: 1rem;">
+                            <p>You can support our work by purchasing our cultural guides and Darija dictionary, sharing our content, connecting us with local storytellers and artisans, or collaborating on documentation projects. Every contribution helps preserve this unique heritage for future generations.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" style="background-color: var(--color-white); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; cursor: pointer;">
+                        <h3 style="margin: 0; font-size: 1.2rem; color: var(--color-deep-brown);">Is the content available in languages other than English?</h3>
+                    </div>
+                    <div class="accordion-content" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                        <div style="padding: 1.5rem; background-color: var(--color-warm-cream); border-radius: 8px; margin-bottom: 1rem;">
+                            <p>Currently, most of our content is in English, with our Darija dictionary featuring Moroccan Arabic. We're working on expanding to French and Standard Arabic. If you're interested in translation collaboration, please get in touch.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                
+                <!-- Footer Column 1 -->
+                <div class="footer-column">
+                    <h4>Sijilmassa Guide</h4>
+                    <p>Authentic Moroccan heritage, cultural stories, and forgotten histories of Southeastern Morocco.</p>
+                </div>
+
+                <!-- Footer Column 2 -->
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="../guide/index.html">Travel Guide</a></li>
+                        <li><a href="../history/index.html">History</a></li>
+                        <li><a href="../culture/index.html">Culture</a></li>
+                        </ul>
+                </div>
+
+                <!-- Footer Column 3 -->
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="../darija/index.html">Darija Dictionary</a></li>
+                        <li><a href="../visual-stories/index.html">Visual Stories</a></li>
+                        <li><a href="../blog/index.html">Blog</a></li>
+                        <li><a href="../shop/index.html">Shop</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4 -->
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="../about/index.html">About Us</a></li>
+                        <li><a href="index.html">Contact</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sijilmassa Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/components.js"></script>
+    
+    <!-- Contact Form Handler -->
+    <script>
+        // Contact form submission handler
+        document.getElementById('contact-form-main').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Simulate form submission (replace with actual backend call)
+            console.log('Form submitted:', formData);
+            
+            // Show success message
+            this.style.display = 'none';
+            document.getElementById('form-success').style.display = 'block';
+            
+            // In production, you would send this to a backend:
+            // fetch('/api/contact', {
+            //     method: 'POST',
+            //     headers: { 'Content-Type': 'application/json' },
+            //     body: JSON.stringify(formData)
+            // });
+        });
+    </script>
+
+</body>
+</html>
+
